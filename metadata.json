@@ -1,0 +1,9 @@
+
+{
+  "name": "M.T.N Sakib - Software Developer Portfolio",
+  "description": "A high-end, modern developer portfolio featuring an AI career assistant powered by Gemini API, interactive project showcases, and a responsive dark-themed UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
