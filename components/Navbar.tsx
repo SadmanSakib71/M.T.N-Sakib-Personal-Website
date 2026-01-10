@@ -108,7 +108,7 @@ const Navbar: React.FC = () => {
                 </a>
               </div>
               <a
-                href="../public/M.T.N Sakib Software Developer.pdf"
+                href="https://drive.google.com/file/d/1LL7Is89p_i-gOrNpvnu2B_pfin7bBaI8/view?usp=sharing"
                 className="text-xs font-bold uppercase tracking-widest text-orange-600 hover:text-white transition-colors block"
                 onClick={handleLinkClick}
               >
@@ -163,7 +163,7 @@ const Navbar: React.FC = () => {
             </a>
           </div>
           <a
-            href="../public/M.T.N Sakib Software Developer.pdf"
+            href="https://drive.google.com/file/d/1LL7Is89p_i-gOrNpvnu2B_pfin7bBaI8/view?usp=sharing"
             className="text-[10px] font-bold uppercase tracking-widest text-orange-600 hover:text-white transition-colors"
           >
             Download Resume
