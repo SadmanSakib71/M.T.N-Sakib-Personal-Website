@@ -1,3 +1,6 @@
+import uappChat from "./public/chat-uapp.png";
+import uappPortal from "./public/Uapp-portal.png";
+import uappWebsite from "./public/uapp-website.png";
 import { Experience, Project, Skill } from "./types";
 
 export const PERSONAL_INFO = {
@@ -32,7 +35,7 @@ export const PROJECTS: Project[] = [
       "Developed and maintained a global student recruitment platform with role-based access,enabling students and employees to manage profiles, applications, and workflows securely.",
     tags: ["React", "JavaScript"],
     link: "http://portal-test.uapp.uk/",
-    image: "/public/Uapp-portal.png",
+    image: uappPortal,
   },
   {
     id: "2",
@@ -42,7 +45,7 @@ export const PROJECTS: Project[] = [
     tags: ["Next.js"],
     link: "http://test.uapp.uk/",
 
-    image: "/public//uapp-website.png",
+    image: uappWebsite,
   },
   {
     id: "3",
@@ -51,7 +54,7 @@ export const PROJECTS: Project[] = [
       "AI-powered chatbot functionality to deliver real-time information on universities, campuses, and courses, improving student engagement and support.",
     tags: ["Next.js", "Postgres db"],
     link: "https://chatuapp.ai/",
-    image: "/public/chat-uapp.png",
+    image: uappChat,
   },
 ];
 
